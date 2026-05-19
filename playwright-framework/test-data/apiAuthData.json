@@ -1,0 +1,16 @@
+{
+  "httpbin": {
+    "basicAuthPath": "/basic-auth",
+    "bearerPath": "/bearer",
+    "expectedAuthenticated": true
+  },
+  "dummyJson": {
+    "loginPath": "/auth/login",
+    "profilePath": "/auth/me",
+    "refreshPath": "/auth/refresh",
+    "expectedUsername": "emilys"
+  },
+  "postmanEcho": {
+    "basicAuthPath": "/basic-auth"
+  }
+}
